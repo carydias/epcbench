@@ -1,0 +1,214 @@
+{
+  "benchmark": "EPCBench v1.0",
+  "suite_version": "4.0.1",
+  "contact": "info@epcbench.com",
+  "url": "https://epcbench.com",
+  "generated_utc": "2026-12-17T02:46:04Z",
+  "total_frozen_files": 28,
+  "suite_manifest_sha256": "d6d14d110f05e176625d11742cfa0db3ac4e48928f0241447dc48527da588c3b",
+  "tasks": [
+    {
+      "id": "T01",
+      "facility": "Gas Processing Plant",
+      "scope": "Heat exchangers, flare and power coupling",
+      "path": "tasks/t01_v3.py",
+      "bytes": 17629,
+      "sha256": "58129cedbc9c347c77e7fb7bdab3b5123056e499ed9c021ed707b13209213349"
+    },
+    {
+      "id": "T02",
+      "facility": "Gas Processing Plant",
+      "scope": "3D piping stress and steel pipe-rack",
+      "path": "tasks/t02_piping_struct.py",
+      "bytes": 11873,
+      "sha256": "50f6af8972f9d6574cc17768cf615ec362be38bb964ac9f9d0277094d6eaad3d"
+    },
+    {
+      "id": "T03",
+      "facility": "Gas Processing Plant",
+      "scope": "Emergency blowdown, flare and safety systems",
+      "path": "tasks/t03_blowdown_flare_sis.py",
+      "bytes": 13989,
+      "sha256": "e67e376f0558f1a6ad46effbc3a14efa13b6cffa37f9dc572fc30d3ce94fe1b1"
+    },
+    {
+      "id": "T04",
+      "facility": "Gas Processing Plant",
+      "scope": "Pre-startup safety audit (seeded defects)",
+      "path": "tasks/t04_pssr_audit.py",
+      "bytes": 14265,
+      "sha256": "04678f1bf5df78e3d6e0fc7d01a963f9ef5646a5ce943edc134f6c39c0b34b3a"
+    },
+    {
+      "id": "T05",
+      "facility": "Chemical Plant & Utilities",
+      "scope": "Steam utilities and power dispatch",
+      "path": "tasks/t05_utility_elec.py",
+      "bytes": 13638,
+      "sha256": "3b79a50d2e41198b90f900e2d3825dc3f5515e9ac9e33013274e52286a8f51d1"
+    },
+    {
+      "id": "T06",
+      "facility": "Chemical Plant & Utilities",
+      "scope": "Value engineering (25-30% cost reduction)",
+      "path": "tasks/t06_value_eng.py",
+      "bytes": 13536,
+      "sha256": "889683aa1dd4346ec845209158418d7544ead2521ca5835ac234012566784b7d"
+    },
+    {
+      "id": "T07",
+      "facility": "Chemical Plant & Utilities",
+      "scope": "Class 4 cost, schedule and QRA siting",
+      "path": "tasks/t07_class4_qra.py",
+      "bytes": 10528,
+      "sha256": "714c3ddc048ae7dec20fe4650a47d7dffd49537b99bf66801525f8320710e415"
+    },
+    {
+      "id": "T08",
+      "facility": "Chemical Plant & Utilities",
+      "scope": "Brownfield distillation revamp",
+      "path": "tasks/t08_nrtl_utility.py",
+      "bytes": 10863,
+      "sha256": "b222845c7e63e77a04d967ef6d7d4814b4ac237f069bde5ad7b19e6cf75cad50"
+    },
+    {
+      "id": "T09",
+      "facility": "Pipeline & Export Terminal",
+      "scope": "Multiphase gas gathering and flare routing",
+      "path": "tasks/t09_gather_flare.py",
+      "bytes": 2204,
+      "sha256": "9ba0103dea7333bea67c4d2f2a233c179a608b4b6bb0578187203609d1f14403"
+    },
+    {
+      "id": "T10",
+      "facility": "Pipeline & Export Terminal",
+      "scope": "Booster power and discharge piping",
+      "path": "tasks/t10_pipeline_elec_piping.py",
+      "bytes": 2395,
+      "sha256": "d70706286e73b5cc3d6022b559c23e418f5c261eabd51aa3e2b9adaf56e2e2a3"
+    },
+    {
+      "id": "T11",
+      "facility": "Pipeline & Export Terminal",
+      "scope": "Pre-FEED concept selection (3 options)",
+      "path": "tasks/t11_prefeed_concept.py",
+      "bytes": 2312,
+      "sha256": "ef94466b45a770f780cd951445837bff0c52e1c82cb165ff309cab919753f6cb"
+    },
+    {
+      "id": "T12",
+      "facility": "Pipeline & Export Terminal",
+      "scope": "Terminal turnaround and commissioning audit",
+      "path": "tasks/t12_terminal_turnaround_audit.py",
+      "bytes": 2367,
+      "sha256": "b9c1ec341bee09272e36d1360f6223f560ae788755cfac817d7b42c36406e43a"
+    }
+  ],
+  "components": {
+    "engines": {
+      "file_count": 3,
+      "component_sha256": "3ce0ddb261ec6ca89d98dd806cd5989ac4bfef0408d5fc6cc880ca39bcc442a2",
+      "files": [
+        {
+          "path": "engines/engine_alpha.py",
+          "bytes": 40553,
+          "sha256": "eeab953da5995c8d81394a5e3bef89be52b69cdc95e4fe79b5454fe5373bbd7a"
+        },
+        {
+          "path": "engines/engine_beta.py",
+          "bytes": 20126,
+          "sha256": "9aa3306f48d65671cdb73bdaeac6c314011233ac68168f90197862a8635b97fb"
+        },
+        {
+          "path": "engines/engine_gamma.py",
+          "bytes": 46323,
+          "sha256": "dda9cca501c310f0f558ae7339bf5b51b0d81530d7776e3ba559590df5a4147b"
+        }
+      ]
+    },
+    "templates": {
+      "file_count": 5,
+      "component_sha256": "13f3eba8209ec7b7c3ba8b81316672d3bb91cb2997c1ba4447f0b391f8af6968",
+      "files": [
+        {
+          "path": "templates/alpha/generator.py",
+          "bytes": 37909,
+          "sha256": "e23824fb6503c2f504579f0a9f073ebcd9a7986cb819ad1047d502e6c8301aec"
+        },
+        {
+          "path": "templates/beta/build_beta.py",
+          "bytes": 39979,
+          "sha256": "c980e5779a9abce72057d2d760be083af089551ec7d192132afab489d9e1a18a"
+        },
+        {
+          "path": "templates/beta/search_beta.py",
+          "bytes": 2044,
+          "sha256": "2e973950bb057e9359f7254ec1e68e70af760739c99d81bdcd48d1238a4e8717"
+        },
+        {
+          "path": "templates/gamma/build_gamma.py",
+          "bytes": 105369,
+          "sha256": "ef531e05fe77bc6e4ad0fb0c72ba74b690a081eb754384f6a348d17adc7a9b0a"
+        },
+        {
+          "path": "templates/gamma/search_gamma.py",
+          "bytes": 16883,
+          "sha256": "227e3c8f97b09a51b10a4951ee74464f697113ccf6027090de3f0187bb6c7aca"
+        }
+      ]
+    },
+    "common": {
+      "file_count": 8,
+      "component_sha256": "1651f7ddd2c3ba4a92e3223563ab5d64a71333c14feabf1fbaf5d9b2c9b99496",
+      "files": [
+        {
+          "path": "common/__init__.py",
+          "bytes": 403,
+          "sha256": "66d0da36096a28ddbc09cc303791f5f99f4f3fba9bd4eca4e8537e64118ed17a"
+        },
+        {
+          "path": "common/boq_schedule.py",
+          "bytes": 6831,
+          "sha256": "1c8b9cc4726855335e0acbaf2d6f545adf70e445d2c01d30e1ae08e3c3169f82"
+        },
+        {
+          "path": "common/case_basis.py",
+          "bytes": 10591,
+          "sha256": "61b5af2c962cd7008c81b5997ef371e6781ac44da01c1a785cd1194bb06f334d"
+        },
+        {
+          "path": "common/idc_server_base.py",
+          "bytes": 5139,
+          "sha256": "4d1e0a62879f7f0391249dfe9b48a242285bdff13494697169b29ebf58ee44f4"
+        },
+        {
+          "path": "common/lint_base.py",
+          "bytes": 11433,
+          "sha256": "455f4874a75a4eeb780ca5389d066630259728644ba1b9c37f5fde0898d47560"
+        },
+        {
+          "path": "common/opsec_check.py",
+          "bytes": 4781,
+          "sha256": "0d45cca00e70e726ff0cc05e9294cf1124b02c92cd8cc9c8f33399d7fde2f8bc"
+        },
+        {
+          "path": "common/ro_manifest.py",
+          "bytes": 1196,
+          "sha256": "8f50900b51e6fea95fc9f78974270478851b89aa5337c0e30b55c62008fa3cec"
+        },
+        {
+          "path": "common/solver_patch.py",
+          "bytes": 2896,
+          "sha256": "9000e09507cc5e914b577867df1c3252ba42b9482b997244f8e0afb161573e1d"
+        }
+      ]
+    }
+  },
+  "sample_task_bundle": {
+    "filename": "sample_task_bundle.tar.gz",
+    "file_count": 134,
+    "bytes": 19643,
+    "sha256": "3d3235ffdb4fc6755b76981c862a6124628836697cb9f4c896507006e78aa089",
+    "note": "Representative pre-freeze coupled FEED workspace; NOT one of the 12 private evaluation packages T01-T12."
+  }
+}
