@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EPCBench v1.1 — epcbench.com</title>
+<title>EPCBench v1.1.1 — epcbench.com</title>
 <style>
   @page {
     size: A4;
@@ -15,7 +15,7 @@
       font-family: "Segoe UI", Arial, sans-serif;
     }
     @bottom-left {
-      content: "EPCBench v1.1 · epcbench.com · info@epcbench.com";
+      content: "EPCBench v1.1.1 · epcbench.com · info@epcbench.com";
       font-size: 8.5pt;
       color: #595959;
       font-family: "Segoe UI", Arial, sans-serif;
@@ -188,32 +188,32 @@
 </head>
 <body>
 <div class="web-bar">
-  <div><strong>EPCBench v1.1</strong> &middot; <span>epcbench.com</span> &middot; <a href="https://doi.org/10.5281/zenodo.25315261" target="_blank" rel="noopener">DOI: 10.5281/zenodo.25315261</a></div>
+  <div><strong>EPCBench v1.1.1</strong> &middot; <span>epcbench.com</span> &middot; <a href="https://doi.org/10.5281/zenodo.25315261" target="_blank" rel="noopener">DOI: 10.5281/zenodo.25315261</a></div>
   <div class="web-actions">
     <a href="mailto:info@epcbench.com">info@epcbench.com</a>
     <a href="./SUITE_MANIFEST.json">SHA-256 Manifest</a>
     <a href="./sample_task_bundle.tar.gz">Sample Task</a>
-    <a class="pdf-btn" href="./EPCBench_v1.1.pdf">Download PDF</a>
+    <a class="pdf-btn" href="./EPCBench_v1.1.1.pdf">Download PDF</a>
   </div>
 </div>
 <div class="page-shell">
 
 <header class="doc-header">
-  <span class="doc-title">EPCBENCH V1.1 &middot; EPCBENCH.COM</span>
-  <span>Release &middot; 19 December 2026</span>
+  <span class="doc-title">EPCBENCH V1.1.1 &middot; EPCBENCH.COM</span>
+  <span>Release &middot; 23 December 2026</span>
 </header>
 
-<h1>EPCBench v1.1: Deterministic Evaluation of AI Agents on Multi-Discipline Process &amp; Plant FEED</h1>
+<h1>EPCBench v1.1.1: Deterministic Evaluation of AI Agents on Multi-Discipline Process &amp; Plant FEED</h1>
 <p class="meta-line">Peter Carydias, CEng CPEng &middot; <a href="https://epcbench.com" style="color:#000000; font-weight:bold;">epcbench.com</a> &middot; <a href="mailto:info@epcbench.com" style="color:#000000;">info@epcbench.com</a> &middot; DOI: <a href="https://doi.org/10.5281/zenodo.25315261" style="color:#000000;">10.5281/zenodo.25315261</a><br>Model Cohort ID is <code>epc-8h-v1</code> (12 frozen packages &middot; 1,000-turn ceiling &middot; uniform effort=high)</p>
 
 <div class="scr-box">
   <p>In our modelling, Process-plant FEED packages require 120&ndash;150 interdependent files to satisfy thermodynamics, piping stress, relief, electrical load, and cost simultaneously.</p>
   <p>However, current public engineering benchmarks skip the coupled interdisciplinary nature of process FEED, rely on LLM-rubric judges, and/or publish open task sets exposed to training contamination.</p>
-  <p>EPCBench grades frontier models in agentic harnesses deterministically on 12 private fictional FEED packages. Across 96 single repetition runs, models average <strong>70.4%</strong> partial completion but only <strong>24.0% (23/96)</strong> strict compliance. Some models exhibit better performance reliability than others run to run. And cross-discipline consistency within long-horizon FEED tasks and engineering margins continue to trip up frontier models.</p>
+  <p>EPCBench grades frontier models in agentic harnesses deterministically on 12 private fictional FEED packages. Across 132 single repetition runs, models average <strong>69.6%</strong> partial completion but only <strong>23.5% (31/132)</strong> strict compliance. Some models exhibit better performance reliability than others run to run. And cross-discipline consistency within long-horizon FEED tasks and engineering margins continue to trip up frontier models.</p>
 </div>
 
 <h2>1. Benchmark Design and Uniformity Controls</h2>
-<p><strong>EPCBench v1.1</strong> covers <strong>three synthetic and fictional industrial facilities</strong> (4 packages each, 12 total), where changing one unit alters downstream flare, pipe-rack, power, and cost:</p>
+<p><strong>EPCBench v1.1.1</strong> covers <strong>three synthetic and fictional industrial facilities</strong> (4 packages each, 12 total), where changing one unit alters downstream flare, pipe-rack, power, and cost:</p>
 <ol>
   <li><strong>Gas Processing Plant (<code>T01-T04</code>):</strong> Exchanger/flare/power coupling; 3D piping stress and pipe-rack; blowdown, flare and SIS; pre-startup safety audit.</li>
   <li><strong>Chemical Plant &amp; Utilities (<code>T05-T08</code>):</strong> Steam and power dispatch; value engineering under safety margins; Class 4 cost, schedule and QRA siting; distillation revamp.</li>
@@ -250,23 +250,23 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td><strong>Gemini 4 Neon</strong></td><td>agy CLI</td><td class="num">12/12</td><td class="num"><strong>41.7% (5/12)</strong></td><td class="num">74.8%</td><td class="num">36 min</td><td class="num">$6.56</td><td class="num">$78.70</td></tr><tr><td><strong>GPT-6.3 Astra</strong></td><td>Codex CLI</td><td class="num">12/12</td><td class="num"><strong>33.3% (4/12)</strong></td><td class="num">81.8%</td><td class="num">12 min</td><td class="num">$4.87</td><td class="num">$58.40</td></tr><tr><td><strong>DeepSeek v4.1 Flash (1214)</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>33.3% (4/12)</strong></td><td class="num">76.9%</td><td class="num">68 min</td><td class="num">$1.00</td><td class="num">$11.97</td></tr><tr><td><strong>Claude Sonnet 5.5</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>25.0% (3/12)</strong></td><td class="num">69.7%</td><td class="num">73 min</td><td class="num">$6.10</td><td class="num">$73.21</td></tr><tr><td><strong>Claude Opus 5.5</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>16.7% (2/12)</strong></td><td class="num">73.1%</td><td class="num">66 min</td><td class="num">$12.95</td><td class="num">$155.34</td></tr><tr><td><strong>Muse Ember 1.1</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>16.7% (2/12)</strong></td><td class="num">67.7%</td><td class="num">37 min</td><td class="num">$0.28</td><td class="num">$3.40</td></tr><tr><td><strong>Mistral 5 Flash</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>16.7% (2/12)</strong></td><td class="num">63.2%</td><td class="num">9 min</td><td class="num">$0.15</td><td class="num">$1.78</td></tr><tr><td><strong>Mistral 5 Nano</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>8.3% (1/12)</strong></td><td class="num">55.7%</td><td class="num">27 min</td><td class="num">$0.13</td><td class="num">$1.52</td></tr>
+    <tr><td><strong>Gemini 4 Neon</strong></td><td>agy CLI</td><td class="num">12/12</td><td class="num"><strong>41.7% (5/12)</strong></td><td class="num">74.8%</td><td class="num">36 min</td><td class="num">$6.56</td><td class="num">$78.70</td></tr><tr><td><strong>GPT-6.3 Astra</strong></td><td>Codex CLI</td><td class="num">12/12</td><td class="num"><strong>33.3% (4/12)</strong></td><td class="num">81.8%</td><td class="num">12 min</td><td class="num">$4.87</td><td class="num">$58.40</td></tr><tr><td><strong>DeepSeek v4.1 Flash (1214)</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>33.3% (4/12)</strong></td><td class="num">76.9%</td><td class="num">68 min</td><td class="num">$1.00</td><td class="num">$11.97</td></tr><tr><td><strong>Claude Opus 5.6</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>25.0% (3/12)</strong></td><td class="num">71.6%</td><td class="num">31 min</td><td class="num">$5.34</td><td class="num">$64.02</td></tr><tr><td><strong>Claude Sonnet 5.5</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>25.0% (3/12)</strong></td><td class="num">69.7%</td><td class="num">73 min</td><td class="num">$6.10</td><td class="num">$73.21</td></tr><tr><td><strong>Gemini Helium</strong></td><td>agy CLI</td><td class="num">12/12</td><td class="num"><strong>25.0% (3/12)</strong></td><td class="num">68.6%</td><td class="num">21 min</td><td class="num">$3.44</td><td class="num">$41.31</td></tr><tr><td><strong>Claude Opus 5.5</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>16.7% (2/12)</strong></td><td class="num">73.1%</td><td class="num">66 min</td><td class="num">$12.95</td><td class="num">$155.34</td></tr><tr><td><strong>Muse Ember 1.1</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>16.7% (2/12)</strong></td><td class="num">67.7%</td><td class="num">37 min</td><td class="num">$0.28</td><td class="num">$3.40</td></tr><tr><td><strong>Mistral 5 Flash</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>16.7% (2/12)</strong></td><td class="num">63.2%</td><td class="num">9 min</td><td class="num">$0.15</td><td class="num">$1.78</td></tr><tr><td><strong>Claude Sonnet 5.6</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>16.7% (2/12)</strong></td><td class="num">62.5%</td><td class="num">132 min</td><td class="num">$2.40</td><td class="num">$28.80</td></tr><tr><td><strong>Mistral 5 Nano</strong></td><td>Claude Code</td><td class="num">12/12</td><td class="num"><strong>8.3% (1/12)</strong></td><td class="num">55.7%</td><td class="num">27 min</td><td class="num">$0.13</td><td class="num">$1.52</td></tr>
   </tbody>
 </table></div>
-<p style="font-size: 8.4pt; color: #595959; margin-top: -4pt;"><em>API cost computed from exact logged per-turn tokens (separating cache reads/writes and long-context tiers) at Dec 2026 published list rates: Neon $3/$0.15/$15, Astra $8/$0.40/$40 (&gt;272k: $16/$0.80/$60), DeepSeek Flash $0.30/$0.006/$1.20 (peak), Sonnet 5.5 $2/$0.10/$10 ($4 1h cache write), Opus 5.5 $4/$0.20/$20 ($8 1h cache write), Muse $0.07/$0.002/$0.35, Mistral 5 Flash $0.105/$0.0125/$0.30, Mistral 5 Nano $0.0525/$0.00625/$0.15 per 1M tokens.</em></p>
+<p style="font-size: 8.4pt; color: #595959; margin-top: -4pt;"><em>API cost computed from exact logged per-turn tokens (separating cache reads/writes and long-context tiers) at Dec 2026 published list rates: Neon $3/$0.15/$15, Helium $1.50/$0.075/$7.50, Astra $8/$0.40/$40 (&gt;272k: $16/$0.80/$60), DeepSeek Flash $0.30/$0.006/$1.20 (peak), Sonnet 5.5/5.6 $2/$0.10/$10 ($4 1h cache write), Opus 5.5/5.6 $4/$0.20/$20 ($8 1h cache write), Muse $0.07/$0.002/$0.35, Mistral 5 Flash $0.105/$0.0125/$0.30, Mistral 5 Nano $0.0525/$0.00625/$0.15 per 1M tokens.</em></p>
 <p><strong>Gemini 4 Neon</strong> leads strict end-to-end delivery at <strong>41.7%</strong>, while <strong>GPT-6.3 Astra</strong> leads partial subsystem execution at <strong>81.8%</strong>. Partial score weights visible design register checks (70%) and hidden operating verification (30%), awarding 100% only on full strict compliance.</p>
 <div class="note-box">
-  <strong>Multi-Rep Stability Check:</strong> Single-trial (r1) scores carry wide stochastic variance on coupled 120-file deliverables. <strong>DeepSeek v4.1 Flash (1214) (n=3, 36 runs):</strong> r1: 4/12, r2: 0/12, r3: 3/12 &rarr; mean <strong>19.4% (7/36)</strong>, <code>pass@3</code> = <strong>33.3% (4/12)</strong>, <code>pass^3</code> = <strong>0.0% (0/12)</strong>. Expanding multi-rep coverage to remaining frontier models is tracked in subsequent point releases.
+  <strong>Multi-Rep Stability Check:</strong> Single-trial (r1) scores carry wide stochastic variance on coupled 120-file deliverables. <strong>Claude Opus 5.6 (n=3, 36 runs):</strong> r1: 3/12, r2: 3/12, r3: 5/12 &rarr; mean <strong>30.6% (11/36)</strong>, <code>pass@3</code> = <strong>50.0% (6/12)</strong>, <code>pass^3</code> = <strong>16.7% (2/12)</strong>. <strong>Claude Sonnet 5.6 (n=3, 36 runs):</strong> r1: 2/12, r2: 2/12, r3: 4/12 &rarr; mean <strong>22.2% (8/36)</strong>, <code>pass@3</code> = <strong>41.7% (5/12)</strong>, <code>pass^3</code> = <strong>8.3% (1/12)</strong>. <strong>DeepSeek v4.1 Flash (1214) (n=3, 36 runs):</strong> r1: 4/12, r2: 0/12, r3: 3/12 &rarr; mean <strong>19.4% (7/36)</strong>, <code>pass@3</code> = <strong>33.3% (4/12)</strong>, <code>pass^3</code> = <strong>0.0% (0/12)</strong>. Expanding multi-rep coverage to remaining frontier models is tracked in subsequent point releases.
 </div>
 
-<div class="figure-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 623" width="780" height="623">
-<rect width="780" height="623" fill="#FFFFFF"/>
+<div class="figure-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 791" width="780" height="791">
+<rect width="780" height="791" fill="#FFFFFF"/>
 <text x="20" y="16" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2" fill="#595959">FIG 01</text>
 <text x="20" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#000000">Partial execution credit vs strict end-to-end delivery by model</text>
-<text x="20" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-style="italic" fill="#595959">Macro-averaged over attempted tasks; effort=high uniform cohort (96 graded runs, cohort epc-8h-v1)</text>
-<rect x="283.6" y="84" width="46.2" height="442" fill="#F8F8F8"/>
-<line x1="283.6" y1="84" x2="283.6" y2="526" stroke="#000000" stroke-width="1" stroke-dasharray="3,2"/>
-<line x1="329.8" y1="84" x2="329.8" y2="526" stroke="#000000" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="20" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-style="italic" fill="#595959">Macro-averaged over attempted tasks; effort=high uniform cohort (132 graded runs, cohort epc-8h-v1)</text>
+<rect x="283.6" y="84" width="46.2" height="610" fill="#F8F8F8"/>
+<line x1="283.6" y1="84" x2="283.6" y2="694" stroke="#000000" stroke-width="1" stroke-dasharray="3,2"/>
+<line x1="329.8" y1="84" x2="329.8" y2="694" stroke="#000000" stroke-width="1" stroke-dasharray="3,2"/>
 <text x="335.8" y="80" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#000000">GDPx full-pass band (8–19%)</text>
 <text x="20" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Gemini 4 Neon</text>
 <text x="20" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">agy CLI · 12/12 tasks</text>
@@ -295,68 +295,95 @@
 <rect x="250" y="226" width="140.0" height="15" rx="3" fill="#1F2933"/>
 <text x="680" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">33.3% (4/12)</text>
 <line x1="20" y1="250" x2="760" y2="250" stroke="#F0F0F0" stroke-width="1"/>
-<text x="20" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Sonnet 5.5</text>
+<text x="20" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Opus 5.6</text>
 <text x="20" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code · 12/12 tasks</text>
 <rect x="250" y="262" width="420" height="15" rx="3" fill="#E5E5E5"/>
-<rect x="250" y="262" width="292.7" height="15" rx="3" fill="#000000"/>
-<text x="680" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">69.7%</text>
+<rect x="250" y="262" width="300.6" height="15" rx="3" fill="#000000"/>
+<text x="680" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">71.6%</text>
 <rect x="250" y="282" width="420" height="15" rx="3" fill="#E5E5E5"/>
 <rect x="250" y="282" width="105.0" height="15" rx="3" fill="#1F2933"/>
 <text x="680" y="294" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">25.0% (3/12)</text>
 <line x1="20" y1="306" x2="760" y2="306" stroke="#F0F0F0" stroke-width="1"/>
-<text x="20" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Opus 5.5</text>
+<text x="20" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Sonnet 5.5</text>
 <text x="20" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code · 12/12 tasks</text>
 <rect x="250" y="318" width="420" height="15" rx="3" fill="#E5E5E5"/>
-<rect x="250" y="318" width="307.1" height="15" rx="3" fill="#000000"/>
-<text x="680" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">73.1%</text>
+<rect x="250" y="318" width="292.7" height="15" rx="3" fill="#000000"/>
+<text x="680" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">69.7%</text>
 <rect x="250" y="338" width="420" height="15" rx="3" fill="#E5E5E5"/>
-<rect x="250" y="338" width="70.0" height="15" rx="3" fill="#1F2933"/>
-<text x="680" y="350" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">16.7% (2/12)</text>
+<rect x="250" y="338" width="105.0" height="15" rx="3" fill="#1F2933"/>
+<text x="680" y="350" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">25.0% (3/12)</text>
 <line x1="20" y1="362" x2="760" y2="362" stroke="#F0F0F0" stroke-width="1"/>
-<text x="20" y="386" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Muse Ember 1.1</text>
-<text x="20" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code · 12/12 tasks</text>
+<text x="20" y="386" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Gemini Helium</text>
+<text x="20" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">agy CLI · 12/12 tasks</text>
 <rect x="250" y="374" width="420" height="15" rx="3" fill="#E5E5E5"/>
-<rect x="250" y="374" width="284.2" height="15" rx="3" fill="#000000"/>
-<text x="680" y="386" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">67.7%</text>
+<rect x="250" y="374" width="288.1" height="15" rx="3" fill="#000000"/>
+<text x="680" y="386" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">68.6%</text>
 <rect x="250" y="394" width="420" height="15" rx="3" fill="#E5E5E5"/>
-<rect x="250" y="394" width="70.0" height="15" rx="3" fill="#1F2933"/>
-<text x="680" y="406" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">16.7% (2/12)</text>
+<rect x="250" y="394" width="105.0" height="15" rx="3" fill="#1F2933"/>
+<text x="680" y="406" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">25.0% (3/12)</text>
 <line x1="20" y1="418" x2="760" y2="418" stroke="#F0F0F0" stroke-width="1"/>
-<text x="20" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Flash</text>
+<text x="20" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Opus 5.5</text>
 <text x="20" y="458" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code · 12/12 tasks</text>
 <rect x="250" y="430" width="420" height="15" rx="3" fill="#E5E5E5"/>
-<rect x="250" y="430" width="265.6" height="15" rx="3" fill="#000000"/>
-<text x="680" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">63.2%</text>
+<rect x="250" y="430" width="307.1" height="15" rx="3" fill="#000000"/>
+<text x="680" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">73.1%</text>
 <rect x="250" y="450" width="420" height="15" rx="3" fill="#E5E5E5"/>
 <rect x="250" y="450" width="70.0" height="15" rx="3" fill="#1F2933"/>
 <text x="680" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">16.7% (2/12)</text>
 <line x1="20" y1="474" x2="760" y2="474" stroke="#F0F0F0" stroke-width="1"/>
-<text x="20" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Nano</text>
+<text x="20" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Muse Ember 1.1</text>
 <text x="20" y="514" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code · 12/12 tasks</text>
 <rect x="250" y="486" width="420" height="15" rx="3" fill="#E5E5E5"/>
-<rect x="250" y="486" width="233.8" height="15" rx="3" fill="#000000"/>
-<text x="680" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">55.7%</text>
+<rect x="250" y="486" width="284.2" height="15" rx="3" fill="#000000"/>
+<text x="680" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">67.7%</text>
 <rect x="250" y="506" width="420" height="15" rx="3" fill="#E5E5E5"/>
-<rect x="250" y="506" width="35.0" height="15" rx="3" fill="#1F2933"/>
-<text x="680" y="518" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">8.3% (1/12)</text>
+<rect x="250" y="506" width="70.0" height="15" rx="3" fill="#1F2933"/>
+<text x="680" y="518" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">16.7% (2/12)</text>
 <line x1="20" y1="530" x2="760" y2="530" stroke="#F0F0F0" stroke-width="1"/>
-<rect x="20" y="540" width="12" height="12" rx="2" fill="#000000"/>
-<text x="38" y="550" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Partial Score (70% visible registers + 30% hidden check)</text>
-<rect x="420" y="540" width="12" height="12" rx="2" fill="#1F2933"/>
-<text x="438" y="550" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Full Strict Pass (100% visible + hidden)</text>
-<line x1="20" y1="585" x2="760" y2="585" stroke="#E5E5E5" stroke-width="1"/>
-<text x="20" y="602" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Gemini 4 Neon leads on both partial credit (74.8%) and strict pass (41.7%).</text>
-<text x="20" y="617" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-style="italic" fill="#595959">Source: EPCBench v1.1 · epcbench.com, 96 graded runs, cohort epc-8h-v1, 19 Dec 2026.</text>
+<text x="20" y="554" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Flash</text>
+<text x="20" y="570" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code · 12/12 tasks</text>
+<rect x="250" y="542" width="420" height="15" rx="3" fill="#E5E5E5"/>
+<rect x="250" y="542" width="265.6" height="15" rx="3" fill="#000000"/>
+<text x="680" y="554" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">63.2%</text>
+<rect x="250" y="562" width="420" height="15" rx="3" fill="#E5E5E5"/>
+<rect x="250" y="562" width="70.0" height="15" rx="3" fill="#1F2933"/>
+<text x="680" y="574" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">16.7% (2/12)</text>
+<line x1="20" y1="586" x2="760" y2="586" stroke="#F0F0F0" stroke-width="1"/>
+<text x="20" y="610" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Sonnet 5.6</text>
+<text x="20" y="626" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code · 12/12 tasks</text>
+<rect x="250" y="598" width="420" height="15" rx="3" fill="#E5E5E5"/>
+<rect x="250" y="598" width="262.4" height="15" rx="3" fill="#000000"/>
+<text x="680" y="610" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">62.5%</text>
+<rect x="250" y="618" width="420" height="15" rx="3" fill="#E5E5E5"/>
+<rect x="250" y="618" width="70.0" height="15" rx="3" fill="#1F2933"/>
+<text x="680" y="630" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">16.7% (2/12)</text>
+<line x1="20" y1="642" x2="760" y2="642" stroke="#F0F0F0" stroke-width="1"/>
+<text x="20" y="666" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Nano</text>
+<text x="20" y="682" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code · 12/12 tasks</text>
+<rect x="250" y="654" width="420" height="15" rx="3" fill="#E5E5E5"/>
+<rect x="250" y="654" width="233.8" height="15" rx="3" fill="#000000"/>
+<text x="680" y="666" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">55.7%</text>
+<rect x="250" y="674" width="420" height="15" rx="3" fill="#E5E5E5"/>
+<rect x="250" y="674" width="35.0" height="15" rx="3" fill="#1F2933"/>
+<text x="680" y="686" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">8.3% (1/12)</text>
+<line x1="20" y1="698" x2="760" y2="698" stroke="#F0F0F0" stroke-width="1"/>
+<rect x="20" y="708" width="12" height="12" rx="2" fill="#000000"/>
+<text x="38" y="718" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Partial Score (70% visible registers + 30% hidden check)</text>
+<rect x="420" y="708" width="12" height="12" rx="2" fill="#1F2933"/>
+<text x="438" y="718" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Full Strict Pass (100% visible + hidden)</text>
+<line x1="20" y1="753" x2="760" y2="753" stroke="#E5E5E5" stroke-width="1"/>
+<text x="20" y="770" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Gemini 4 Neon leads on strict pass (41.7%); GPT-6.3 Astra leads on partial credit (81.8%).</text>
+<text x="20" y="785" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-style="italic" fill="#595959">Source: EPCBench v1.1.1 · epcbench.com, 132 graded runs, cohort epc-8h-v1, 23 Dec 2026.</text>
 </svg></div>
 
 <h2>3. Facility Breakdown and Project Matrix</h2>
 <p>Across the three facilities defined in this work (Gas Processing Plant, Chemical Plant &amp; Utilities, and Pipeline &amp; Export Terminal), <strong>6 of 12</strong> packages (<code>T02, T03, T06, T09, T10, T11</code>) were solved end-to-end by at least one model, and <strong>4 additional packages</strong> (<code>T01, T04, T05, T12</code>) cleared either all visible checks or the hidden engineering cases.</p>
 
-<div class="figure-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 597" width="780" height="597">
-<rect width="780" height="597" fill="#FFFFFF"/>
+<div class="figure-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 759" width="780" height="759">
+<rect width="780" height="759" fill="#FFFFFF"/>
 <text x="20" y="16" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2" fill="#595959">FIG 05</text>
 <text x="20" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#000000">Performance by industrial facility category: partial vs full delivery</text>
-<text x="20" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-style="italic" fill="#595959">Cells shaded by macro-averaged partial score; uniform effort=high cohort (96 graded runs, cohort epc-8h-v1)</text>
+<text x="20" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-style="italic" fill="#595959">Cells shaded by macro-averaged partial score; uniform effort=high cohort (132 graded runs, cohort epc-8h-v1)</text>
 <text x="318.0" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Gas Processing</text>
 <text x="318.0" y="98" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">T01–T04</text>
 <text x="494.0" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Chemical Plant</text>
@@ -408,59 +435,92 @@
 <rect x="587" y="278" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.71" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
 <text x="670.0" y="297" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">87.7% partial</text>
 <text x="670.0" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">25% full (1/4)</text>
-<text x="20" y="351" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Sonnet 5.5</text>
+<text x="20" y="351" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Opus 5.6</text>
 <text x="20" y="367" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">(12/12 tasks)</text>
-<rect x="235" y="332" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.60" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="318.0" y="351" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">72.0% partial</text>
+<rect x="235" y="332" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.66" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="318.0" y="351" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">80.4% partial</text>
 <text x="318.0" y="367" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">25% full (1/4)</text>
-<rect x="411" y="332" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.40" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="494.0" y="351" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">44.4% partial</text>
-<text x="494.0" y="367" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
-<rect x="587" y="332" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.75" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="670.0" y="351" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">92.7% partial</text>
-<text x="670.0" y="367" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">50% full (2/4)</text>
-<text x="20" y="405" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Muse Ember 1.1</text>
+<rect x="411" y="332" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.44" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="494.0" y="351" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">49.8% partial</text>
+<text x="494.0" y="367" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">25% full (1/4)</text>
+<rect x="587" y="332" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.69" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="670.0" y="351" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">84.6% partial</text>
+<text x="670.0" y="367" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">25% full (1/4)</text>
+<text x="20" y="405" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Sonnet 5.5</text>
 <text x="20" y="421" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">(12/12 tasks)</text>
-<rect x="235" y="386" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.52" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="318.0" y="405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">61.3% partial</text>
-<text x="318.0" y="421" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">25% full (1/4)</text>
-<rect x="411" y="386" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.56" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="494.0" y="405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">67.1% partial</text>
-<text x="494.0" y="421" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">0% full (0/4)</text>
-<rect x="587" y="386" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.62" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="670.0" y="405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">74.6% partial</text>
-<text x="670.0" y="421" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">25% full (1/4)</text>
-<text x="20" y="459" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Flash</text>
+<rect x="235" y="386" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.60" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="318.0" y="405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">72.0% partial</text>
+<text x="318.0" y="421" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">25% full (1/4)</text>
+<rect x="411" y="386" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.40" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="494.0" y="405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">44.4% partial</text>
+<text x="494.0" y="421" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
+<rect x="587" y="386" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.75" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="670.0" y="405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">92.7% partial</text>
+<text x="670.0" y="421" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">50% full (2/4)</text>
+<text x="20" y="459" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Gemini Helium</text>
 <text x="20" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">(12/12 tasks)</text>
-<rect x="235" y="440" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.62" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="318.0" y="459" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">75.4% partial</text>
-<text x="318.0" y="475" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">25% full (1/4)</text>
-<rect x="411" y="440" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.39" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="494.0" y="459" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">43.3% partial</text>
-<text x="494.0" y="475" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
-<rect x="587" y="440" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.59" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="670.0" y="459" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">71.0% partial</text>
-<text x="670.0" y="475" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">25% full (1/4)</text>
-<text x="20" y="513" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Nano</text>
+<rect x="235" y="440" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.69" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="318.0" y="459" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">84.5% partial</text>
+<text x="318.0" y="475" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">50% full (2/4)</text>
+<rect x="411" y="440" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.52" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="494.0" y="459" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">61.7% partial</text>
+<text x="494.0" y="475" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">25% full (1/4)</text>
+<rect x="587" y="440" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.51" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="670.0" y="459" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">59.6% partial</text>
+<text x="670.0" y="475" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
+<text x="20" y="513" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Muse Ember 1.1</text>
 <text x="20" y="529" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">(12/12 tasks)</text>
-<rect x="235" y="494" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.42" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="318.0" y="513" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">46.8% partial</text>
-<text x="318.0" y="529" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
-<rect x="411" y="494" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.49" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="494.0" y="513" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">57.1% partial</text>
-<text x="494.0" y="529" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
-<rect x="587" y="494" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.53" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
-<text x="670.0" y="513" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">63.1% partial</text>
-<text x="670.0" y="529" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">25% full (1/4)</text>
-<line x1="20" y1="559" x2="760" y2="559" stroke="#E5E5E5" stroke-width="1"/>
-<text x="20" y="576" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Strongest partial traction occurs in Gas Processing and Chemical Plant packages before coupled 3D/turnaround constraints bite.</text>
-<text x="20" y="591" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-style="italic" fill="#595959">Source: EPCBench v1.1 · epcbench.com, 96 graded runs, cohort epc-8h-v1, 19 Dec 2026.</text>
+<rect x="235" y="494" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.52" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="318.0" y="513" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">61.3% partial</text>
+<text x="318.0" y="529" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">25% full (1/4)</text>
+<rect x="411" y="494" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.56" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="494.0" y="513" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">67.1% partial</text>
+<text x="494.0" y="529" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">0% full (0/4)</text>
+<rect x="587" y="494" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.62" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="670.0" y="513" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">74.6% partial</text>
+<text x="670.0" y="529" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">25% full (1/4)</text>
+<text x="20" y="567" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Flash</text>
+<text x="20" y="583" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">(12/12 tasks)</text>
+<rect x="235" y="548" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.62" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="318.0" y="567" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">75.4% partial</text>
+<text x="318.0" y="583" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">25% full (1/4)</text>
+<rect x="411" y="548" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.39" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="494.0" y="567" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">43.3% partial</text>
+<text x="494.0" y="583" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
+<rect x="587" y="548" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.59" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="670.0" y="567" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">71.0% partial</text>
+<text x="670.0" y="583" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">25% full (1/4)</text>
+<text x="20" y="621" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Sonnet 5.6</text>
+<text x="20" y="637" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">(12/12 tasks)</text>
+<rect x="235" y="602" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.60" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="318.0" y="621" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">72.0% partial</text>
+<text x="318.0" y="637" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#E6F4F1">50% full (2/4)</text>
+<rect x="411" y="602" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.49" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="494.0" y="621" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">56.7% partial</text>
+<text x="494.0" y="637" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
+<rect x="587" y="602" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.50" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="670.0" y="621" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">58.8% partial</text>
+<text x="670.0" y="637" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
+<text x="20" y="675" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Nano</text>
+<text x="20" y="691" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">(12/12 tasks)</text>
+<rect x="235" y="656" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.42" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="318.0" y="675" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">46.8% partial</text>
+<text x="318.0" y="691" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
+<rect x="411" y="656" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.49" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="494.0" y="675" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">57.1% partial</text>
+<text x="494.0" y="691" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">0% full (0/4)</text>
+<rect x="587" y="656" width="166" height="42" rx="5" fill="#000000" fill-opacity="0.53" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+<text x="670.0" y="675" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">63.1% partial</text>
+<text x="670.0" y="691" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B5563">25% full (1/4)</text>
+<line x1="20" y1="721" x2="760" y2="721" stroke="#E5E5E5" stroke-width="1"/>
+<text x="20" y="738" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Strongest partial traction occurs in Gas Processing and Chemical Plant packages before coupled 3D/turnaround constraints bite.</text>
+<text x="20" y="753" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-style="italic" fill="#595959">Source: EPCBench v1.1.1 · epcbench.com, 132 graded runs, cohort epc-8h-v1, 23 Dec 2026.</text>
 </svg></div>
 
 <p>On the <strong>12 common packages</strong> completed by every model (<code>T01, T02, T03, T04, T05, T06, T07, T08, T09, T10, T11, T12</code>):</p>
 
-<div class="figure-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 486" width="740" height="486">
-<rect width="740" height="486" fill="#FFFFFF"/>
+<div class="figure-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 612" width="740" height="612">
+<rect width="740" height="612" fill="#FFFFFF"/>
 <text x="20" y="16" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2" fill="#595959">FIG 02</text>
 <text x="20" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#000000">Head to head on the 12 projects every model attempted</text>
 <text x="20" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-style="italic" fill="#595959">Per-project averaged pass rate on T01, T02, T03, T04, T05, T06, T07, T08, T09, T10, T11, T12</text>
@@ -469,44 +529,59 @@
 <rect x="250" y="86" width="110.0" height="24" rx="4" fill="#000000"/>
 <text x="368.0" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">42% (5/12)</text>
 <text x="455" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 36 min</text>
-<text x="20" y="139" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">GPT-6.3 Astra</text>
-<text x="20" y="153" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Codex CLI</text>
-<rect x="250" y="128" width="88.0" height="24" rx="4" fill="#4A4A4A"/>
-<text x="346.0" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">33% (4/12)</text>
-<text x="455" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 12 min</text>
-<text x="20" y="181" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Opus 5.5</text>
-<text x="20" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code</text>
-<rect x="250" y="170" width="44.0" height="24" rx="4" fill="#8A8A8A"/>
-<text x="302.0" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">17% (2/12)</text>
-<text x="455" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">1 of 12 timed out; median 66 min</text>
-<text x="20" y="223" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Sonnet 5.5</text>
+<text x="20" y="139" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Gemini Helium</text>
+<text x="20" y="153" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">agy CLI</text>
+<rect x="250" y="128" width="66.0" height="24" rx="4" fill="#4A4A4A"/>
+<text x="324.0" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">25% (3/12)</text>
+<text x="455" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 21 min</text>
+<text x="20" y="181" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">GPT-6.3 Astra</text>
+<text x="20" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Codex CLI</text>
+<rect x="250" y="170" width="88.0" height="24" rx="4" fill="#8A8A8A"/>
+<text x="346.0" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">33% (4/12)</text>
+<text x="455" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 12 min</text>
+<text x="20" y="223" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Opus 5.6</text>
 <text x="20" y="237" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code</text>
 <rect x="250" y="212" width="66.0" height="24" rx="4" fill="#E5E5E5"/>
 <text x="324.0" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">25% (3/12)</text>
-<text x="455" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 73 min</text>
-<text x="20" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">DeepSeek v4.1 Flash (1214)</text>
+<text x="455" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 31 min</text>
+<text x="20" y="265" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Opus 5.5</text>
 <text x="20" y="279" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code</text>
-<rect x="250" y="254" width="88.0" height="24" rx="4" fill="#8A8A8A"/>
-<text x="346.0" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">33% (4/12)</text>
-<text x="455" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 68 min</text>
-<text x="20" y="307" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Flash</text>
+<rect x="250" y="254" width="44.0" height="24" rx="4" fill="#8A8A8A"/>
+<text x="302.0" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">17% (2/12)</text>
+<text x="455" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">1 of 12 timed out; median 66 min</text>
+<text x="20" y="307" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Sonnet 5.5</text>
 <text x="20" y="321" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code</text>
-<rect x="250" y="296" width="44.0" height="24" rx="4" fill="#000000"/>
-<text x="302.0" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">17% (2/12)</text>
-<text x="455" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 9 min</text>
-<text x="20" y="349" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Nano</text>
+<rect x="250" y="296" width="66.0" height="24" rx="4" fill="#000000"/>
+<text x="324.0" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">25% (3/12)</text>
+<text x="455" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 73 min</text>
+<text x="20" y="349" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Claude Sonnet 5.6</text>
 <text x="20" y="363" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code</text>
-<rect x="250" y="338" width="22.0" height="24" rx="4" fill="#4A4A4A"/>
-<text x="280.0" y="354" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">8% (1/12)</text>
-<text x="455" y="354" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 27 min</text>
-<text x="20" y="391" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Muse Ember 1.1</text>
+<rect x="250" y="338" width="44.0" height="24" rx="4" fill="#4A4A4A"/>
+<text x="302.0" y="354" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">17% (2/12)</text>
+<text x="455" y="354" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 132 min</text>
+<text x="20" y="391" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">DeepSeek v4.1 Flash (1214)</text>
 <text x="20" y="405" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code</text>
-<rect x="250" y="380" width="44.0" height="24" rx="4" fill="#8A8A8A"/>
-<text x="302.0" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">17% (2/12)</text>
-<text x="455" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 37 min</text>
-<line x1="20" y1="448" x2="720" y2="448" stroke="#E5E5E5" stroke-width="1"/>
-<text x="20" y="465" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Gemini 4 Neon (agy CLI) leads at 42%; rates are averaged per project.</text>
-<text x="20" y="480" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-style="italic" fill="#595959">Source: EPCBench v1.1 · epcbench.com common-project subset (96 of 96 graded runs, cohort epc-8h-v1), 19 Dec 2026.</text>
+<rect x="250" y="380" width="88.0" height="24" rx="4" fill="#8A8A8A"/>
+<text x="346.0" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">33% (4/12)</text>
+<text x="455" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 68 min</text>
+<text x="20" y="433" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Flash</text>
+<text x="20" y="447" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code</text>
+<rect x="250" y="422" width="44.0" height="24" rx="4" fill="#E5E5E5"/>
+<text x="302.0" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">17% (2/12)</text>
+<text x="455" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 9 min</text>
+<text x="20" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Mistral 5 Nano</text>
+<text x="20" y="489" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code</text>
+<rect x="250" y="464" width="22.0" height="24" rx="4" fill="#8A8A8A"/>
+<text x="280.0" y="480" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">8% (1/12)</text>
+<text x="455" y="480" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 27 min</text>
+<text x="20" y="517" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Muse Ember 1.1</text>
+<text x="20" y="531" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Claude Code</text>
+<rect x="250" y="506" width="44.0" height="24" rx="4" fill="#000000"/>
+<text x="302.0" y="522" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">17% (2/12)</text>
+<text x="455" y="522" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">0 of 12 timed out; median 37 min</text>
+<line x1="20" y1="574" x2="720" y2="574" stroke="#E5E5E5" stroke-width="1"/>
+<text x="20" y="591" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Gemini 4 Neon (agy CLI) leads at 42%; rates are averaged per project.</text>
+<text x="20" y="606" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-style="italic" fill="#595959">Source: EPCBench v1.1.1 · epcbench.com common-project subset (132 of 132 graded runs, cohort epc-8h-v1), 23 Dec 2026.</text>
 </svg></div>
 <div class="figure-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 495" width="780" height="495">
 <rect width="780" height="495" fill="#FFFFFF"/>
@@ -516,38 +591,39 @@
 <text x="20" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Engineering Package</text>
 <text x="315" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#595959">Facility</text>
 <text x="368" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Neon</text>
-<text x="442" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Astra 6.3</text>
-<text x="516" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Opus 5.5</text>
-<text x="590" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Sonnet 5.5</text>
-<text x="664" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">DS 1214</text>
-<text x="738" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">mistral5flash</text>
+<text x="442" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Helium</text>
+<text x="516" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Astra 6.3</text>
+<text x="590" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">claude-opus-5-6</text>
+<text x="664" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Opus 5.5</text>
+<text x="738" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Sonnet 5.5</text>
 <line x1="20" y1="92" x2="760" y2="92" stroke="#000000" stroke-width="1.5"/>
 <text x="24" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">T01</text>
 <text x="56" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Heat exchangers, flare &amp; power</text>
 <text x="315" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Gas Plant</text>
 <circle cx="368" cy="110" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 368 103 A 7 7 0 0 0 368 117 Z" fill="#000000"/>
-<circle cx="442" cy="110" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
-<path d="M 442 103 A 7 7 0 0 0 442 117 Z" fill="#000000"/>
+<circle cx="442" cy="110" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
 <circle cx="516" cy="110" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 516 103 A 7 7 0 0 0 516 117 Z" fill="#000000"/>
 <circle cx="590" cy="110" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 590 103 A 7 7 0 0 0 590 117 Z" fill="#000000"/>
 <circle cx="664" cy="110" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 664 103 A 7 7 0 0 0 664 117 Z" fill="#000000"/>
-<circle cx="738" cy="110" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
+<circle cx="738" cy="110" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<path d="M 738 103 A 7 7 0 0 0 738 117 Z" fill="#000000"/>
 <rect x="18" y="125" width="744" height="24" rx="3" fill="#F8F8F8"/>
 <text x="24" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">T02</text>
 <text x="56" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">3D piping stress &amp; steel pipe-rack</text>
 <text x="315" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Gas Plant</text>
 <circle cx="368" cy="137" r="7" fill="#000000"/>
 <circle cx="442" cy="137" r="7" fill="#000000"/>
-<circle cx="516" cy="137" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
-<path d="M 516 130 A 7 7 0 0 0 516 144 Z" fill="#000000"/>
+<circle cx="516" cy="137" r="7" fill="#000000"/>
 <circle cx="590" cy="137" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 590 130 A 7 7 0 0 0 590 144 Z" fill="#000000"/>
-<circle cx="664" cy="137" r="7" fill="#000000"/>
-<circle cx="738" cy="137" r="7" fill="#000000"/>
+<circle cx="664" cy="137" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<path d="M 664 130 A 7 7 0 0 0 664 144 Z" fill="#000000"/>
+<circle cx="738" cy="137" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<path d="M 738 130 A 7 7 0 0 0 738 144 Z" fill="#000000"/>
 <rect x="18" y="152" width="744" height="24" rx="3" fill="#F8F8F8"/>
 <text x="24" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">T03</text>
 <text x="56" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Emergency blowdown, flare &amp; safety</text>
@@ -557,8 +633,7 @@
 <circle cx="516" cy="164" r="7" fill="#000000"/>
 <circle cx="590" cy="164" r="7" fill="#000000"/>
 <circle cx="664" cy="164" r="7" fill="#000000"/>
-<circle cx="738" cy="164" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
-<path d="M 738 157 A 7 7 0 0 0 738 171 Z" fill="#000000"/>
+<circle cx="738" cy="164" r="7" fill="#000000"/>
 <text x="24" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">T04</text>
 <text x="56" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Pre-startup safety audit (find errors)</text>
 <text x="315" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Gas Plant</text>
@@ -578,12 +653,12 @@
 <text x="56" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Steam utilities &amp; power dispatch</text>
 <text x="315" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Chem Plant</text>
 <circle cx="368" cy="218" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
-<circle cx="442" cy="218" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
-<path d="M 442 211 A 7 7 0 0 0 442 225 Z" fill="#000000"/>
+<circle cx="442" cy="218" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
 <circle cx="516" cy="218" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 516 211 A 7 7 0 0 0 516 225 Z" fill="#000000"/>
 <circle cx="590" cy="218" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
-<circle cx="664" cy="218" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
+<circle cx="664" cy="218" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<path d="M 664 211 A 7 7 0 0 0 664 225 Z" fill="#000000"/>
 <circle cx="738" cy="218" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
 <rect x="18" y="233" width="744" height="24" rx="3" fill="#F8F8F8"/>
 <text x="24" y="249" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">T06</text>
@@ -591,10 +666,10 @@
 <text x="315" y="249" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Chem Plant</text>
 <circle cx="368" cy="245" r="7" fill="#000000"/>
 <circle cx="442" cy="245" r="7" fill="#000000"/>
-<circle cx="516" cy="245" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
-<path d="M 516 238 A 7 7 0 0 0 516 252 Z" fill="#000000"/>
-<circle cx="590" cy="245" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
-<circle cx="664" cy="245" r="7" fill="#000000"/>
+<circle cx="516" cy="245" r="7" fill="#000000"/>
+<circle cx="590" cy="245" r="7" fill="#000000"/>
+<circle cx="664" cy="245" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<path d="M 664 238 A 7 7 0 0 0 664 252 Z" fill="#000000"/>
 <circle cx="738" cy="245" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
 <text x="24" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">T07</text>
 <text x="56" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Cost estimate, schedule &amp; safety siting</text>
@@ -619,9 +694,10 @@
 <text x="56" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Multiphase gas gathering &amp; flare</text>
 <text x="315" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Terminal</text>
 <circle cx="368" cy="326" r="7" fill="#000000"/>
-<circle cx="442" cy="326" r="7" fill="#000000"/>
+<circle cx="442" cy="326" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
 <circle cx="516" cy="326" r="7" fill="#000000"/>
-<circle cx="590" cy="326" r="7" fill="#000000"/>
+<circle cx="590" cy="326" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<path d="M 590 319 A 7 7 0 0 0 590 333 Z" fill="#000000"/>
 <circle cx="664" cy="326" r="7" fill="#000000"/>
 <circle cx="738" cy="326" r="7" fill="#000000"/>
 <rect x="18" y="341" width="744" height="24" rx="3" fill="#F8F8F8"/>
@@ -629,28 +705,28 @@
 <text x="56" y="357" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Pipeline hydraulics, power &amp; piping</text>
 <text x="315" y="357" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Terminal</text>
 <circle cx="368" cy="353" r="7" fill="#000000"/>
-<circle cx="442" cy="353" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
-<path d="M 442 346 A 7 7 0 0 0 442 360 Z" fill="#000000"/>
+<circle cx="442" cy="353" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
 <circle cx="516" cy="353" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 516 346 A 7 7 0 0 0 516 360 Z" fill="#000000"/>
 <circle cx="590" cy="353" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 590 346 A 7 7 0 0 0 590 360 Z" fill="#000000"/>
-<circle cx="664" cy="353" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
-<circle cx="738" cy="353" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
+<circle cx="664" cy="353" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<path d="M 664 346 A 7 7 0 0 0 664 360 Z" fill="#000000"/>
+<circle cx="738" cy="353" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<path d="M 738 346 A 7 7 0 0 0 738 360 Z" fill="#000000"/>
 <rect x="18" y="368" width="744" height="24" rx="3" fill="#F8F8F8"/>
 <text x="24" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">T11</text>
 <text x="56" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Early concept selection (3 options)</text>
 <text x="315" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Terminal</text>
 <circle cx="368" cy="380" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 368 373 A 7 7 0 0 0 368 387 Z" fill="#000000"/>
-<circle cx="442" cy="380" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
-<circle cx="516" cy="380" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
-<path d="M 516 373 A 7 7 0 0 0 516 387 Z" fill="#000000"/>
+<circle cx="442" cy="380" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<path d="M 442 373 A 7 7 0 0 0 442 387 Z" fill="#000000"/>
+<circle cx="516" cy="380" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
 <circle cx="590" cy="380" r="7" fill="#000000"/>
 <circle cx="664" cy="380" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 664 373 A 7 7 0 0 0 664 387 Z" fill="#000000"/>
-<circle cx="738" cy="380" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
-<path d="M 738 373 A 7 7 0 0 0 738 387 Z" fill="#000000"/>
+<circle cx="738" cy="380" r="7" fill="#000000"/>
 <text x="24" y="411" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">T12</text>
 <text x="56" y="411" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Turnaround &amp; commissioning audit</text>
 <text x="315" y="411" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Terminal</text>
@@ -664,7 +740,8 @@
 <path d="M 590 400 A 7 7 0 0 0 590 414 Z" fill="#000000"/>
 <circle cx="664" cy="407" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
 <path d="M 664 400 A 7 7 0 0 0 664 414 Z" fill="#000000"/>
-<circle cx="738" cy="407" r="7" fill="#FFFFFF" stroke="#8A8A8A" stroke-width="1.5"/>
+<circle cx="738" cy="407" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<path d="M 738 400 A 7 7 0 0 0 738 414 Z" fill="#000000"/>
 <circle cx="28" cy="438" r="6" fill="#000000"/>
 <text x="40" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Solved completely (visible + hidden)</text>
 <circle cx="255" cy="438" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
@@ -675,7 +752,7 @@
 <text x="615" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">— Not yet run</text>
 <line x1="20" y1="457" x2="760" y2="457" stroke="#E5E5E5" stroke-width="1"/>
 <text x="20" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">Shaded rows are solved end-to-end (T02, T03, T06, T09, T10, T11); partial only: T01, T04, T05, T12.</text>
-<text x="20" y="489" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-style="italic" fill="#595959">Source: EPCBench v1.1 · epcbench.com, 96 graded runs, cohort epc-8h-v1, 19 Dec 2026.</text>
+<text x="20" y="489" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-style="italic" fill="#595959">Source: EPCBench v1.1.1 · epcbench.com, 132 graded runs, cohort epc-8h-v1, 23 Dec 2026.</text>
 </svg></div>
 
 <h2>4. Failure Taxonomy: Why Multi-Discipline Packages Break</h2>
@@ -685,36 +762,36 @@
 <rect width="760" height="400" fill="#FFFFFF"/>
 <text x="20" y="16" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2" fill="#595959">FIG 04</text>
 <text x="20" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#000000">Why runs fail: physics, paperwork, hidden cases or the clock</text>
-<text x="20" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-style="italic" fill="#595959">Mutually exclusive breakdown of all 96 graded runs across 8 models</text>
+<text x="20" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-style="italic" fill="#595959">Mutually exclusive breakdown of all 132 graded runs across 11 models</text>
 <text x="20" y="97" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Physics or safety failure</text>
 <rect x="270" y="83" width="310.0" height="22" rx="4" fill="#8A8A8A"/>
-<text x="588.0" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">36 (38%)</text>
+<text x="588.0" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">50 (38%)</text>
 <text x="20" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Thermal, overpressure, clash, stress, hydraulic or flare limit broken in the design</text>
 <text x="20" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Register or schema omission</text>
-<rect x="270" y="131" width="25.8" height="22" rx="4" fill="#4A4A4A"/>
-<text x="303.8" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">3 (3%)</text>
+<rect x="270" y="131" width="18.6" height="22" rx="4" fill="#4A4A4A"/>
+<text x="296.6" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">3 (2%)</text>
 <text x="20" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Physics held; cost list, cause-and-effect, schema or findings registers were incomplete</text>
 <text x="20" y="193" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Hidden-case failure</text>
-<rect x="270" y="179" width="284.2" height="22" rx="4" fill="#8A8A8A"/>
-<text x="562.2" y="194" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">33 (34%)</text>
+<rect x="270" y="179" width="291.4" height="22" rx="4" fill="#8A8A8A"/>
+<text x="569.4" y="194" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">47 (36%)</text>
 <text x="20" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Passed every visible check, then failed a hidden upset or turndown case</text>
 <text x="20" y="241" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Timeout</text>
-<rect x="270" y="227" width="8.6" height="22" rx="4" fill="#E5E5E5"/>
-<text x="286.6" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">1 (1%)</text>
+<rect x="270" y="227" width="6.2" height="22" rx="4" fill="#E5E5E5"/>
+<text x="284.2" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">1 (1%)</text>
 <text x="20" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Wall-clock limit hit: 1 with partial progress, 0 with no usable delivery</text>
 <text x="20" y="289" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Passed everything (visible + hidden)</text>
-<rect x="270" y="275" width="198.1" height="22" rx="4" fill="#000000"/>
-<text x="476.1" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">23 (24%)</text>
+<rect x="270" y="275" width="192.2" height="22" rx="4" fill="#000000"/>
+<text x="470.2" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">31 (23%)</text>
 <text x="20" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#595959">Delivered a buildable, cost-checked, safe design package</text>
 <line x1="20" y1="362" x2="740" y2="362" stroke="#E5E5E5" stroke-width="1"/>
-<text x="20" y="379" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">3 of 73 failures kept the physics intact and missed only register or schema items; 33 passed every visible check before a hidden case failed.</text>
-<text x="20" y="394" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-style="italic" fill="#595959">Source: EPCBench v1.1 · epcbench.com, 96 graded runs, cohort epc-8h-v1, 19 Dec 2026.</text>
+<text x="20" y="379" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#000000">3 of 101 failures kept the physics intact and missed only register or schema items; 47 passed every visible check before a hidden case failed.</text>
+<text x="20" y="394" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-style="italic" fill="#595959">Source: EPCBench v1.1.1 · epcbench.com, 132 graded runs, cohort epc-8h-v1, 23 Dec 2026.</text>
 </svg></div>
 
 <ol>
-  <li><strong>Physics or safety/integrity limit broken (36 runs):</strong> Pipe stress, structural drift, thermal approach, relief backpressure, or electrical limits violated.</li>
+  <li><strong>Physics or safety/integrity limit broken (50 runs):</strong> Pipe stress, structural drift, thermal approach, relief backpressure, or electrical limits violated.</li>
   <li><strong>Register or schema omission (3 runs):</strong> Physical sizing acceptable, but deliverables omitted required BoM items, trip-matrix tags, basis cross-references, etc.</li>
-  <li><strong>Caught by hidden operating or upset cases (33 runs):</strong> Work delivered on visible checker gates during design, then failed subsequent undisclosed turndown, seismic, or upset verification at final grading.</li>
+  <li><strong>Caught by hidden operating or upset cases (47 runs):</strong> Work delivered on visible checker gates during design, then failed subsequent undisclosed turndown, seismic, or upset verification at final grading.</li>
   <li><strong>Exhausted the wall-clock limit (1 runs):</strong> Agents running up to their 8 hour limit without a solution &ndash; often due to getting stuck on the interdisciplinary nature of the work.</li>
 </ol>
 
